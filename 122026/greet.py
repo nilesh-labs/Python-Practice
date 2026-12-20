@@ -2,7 +2,7 @@ def greet():
     print('GM')
     print('GE')
 
-def sq(a):
+def sq(a ):
     return a**2
 
 for each in range(1,26):
