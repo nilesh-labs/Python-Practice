@@ -7,6 +7,8 @@ def dec(x):
 def operate(fun,num):
     res=fun(num)
     return res
+
+
 if __name__=='__main__':
     print(operate(inc,5))
     print(operate(dec,7))
