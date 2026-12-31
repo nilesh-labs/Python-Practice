@@ -1,0 +1,16 @@
+{
+  "101": {
+    "name": "John",
+    "age": 31,
+    "dept": null,
+    "salary": 26000,
+    "onpayroll": false
+  },
+  "201": {
+    "name": "Rock",
+    "age": 33,
+    "dept": "IT",
+    "salary": 46000,
+    "onpayroll": true
+  }
+}
